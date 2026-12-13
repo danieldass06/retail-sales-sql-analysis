@@ -12,7 +12,7 @@ segmentation, and window functions.
 segments?
 - How does monthly revenue trend over Q1–Q2?
 - Which products rank #1 in revenue within each category?
-- 
+  
 ## SQL Skills Used
 `CREATE TABLE` | `INNER JOIN` | `GROUP BY` & `HAVING` | `CASE WHEN` | `RANK()
 OVER (PARTITION BY ...)`
